@@ -8,8 +8,51 @@ That leads me to the second iteration. The first thing that I wanted to do and c
 
 Therefore, I wanted to ask many questions linked with this and other aspects of the prototype with the goal in mind. 
 
-## Questions for playtesters: 
+## Questions for playtesters:  
 
-  
+1. What do you think of the enemy detection so it turns and faces you? 
+
+2. What do you think of the speed of the enemy? 
+
+3. What do you think of the distance at which the enemy stops in front of you for attacking? 
+
+4. Right now, the enemy only attacks in the console with a Debug.Log("Enemy attacking"); How can you imagine the actual attack animations and mechanics to be? Is there a certain way you think I sould implement that? 
+
+5. Within a certain resonnable range, what do you think should be added or implemented? 
+
+6. Any more changes, suggestions or advice? 
+
+
+## Design Journal 
+
+ Saturday March 27th 2021: I replayed every prototype so I could get a feel for what I would like to pursue. I also checked my grades and was unhappy that I did not get a good mark on the first one. I wanted to make it better, to make it good. I decided to continue this one and have a good mark on the second iteration and final version of the game to surpass myself. I would like to go forward and try to set the foundations for the Medieval Turney/Gladiator game that I've been wanting to make in my own world for so long. 
+
+Monday March 29 2021: I went on my hunt for good youtube tutorials and inspiration. Found many of them, but especially a RPG series by Brackeys that has many things that I would like to implement like enemy AI, different stats for different characters/weapons/armor etc. which is something that I want to have eventually for my game even if it's only after the class. 
+
+Thrusday April 1st 2021: Found many more videos in the last few days, but settled on following Brackeys' series. I started to clear my code and Unity from what I had before and started implementing a basic enemy as a prism elongated vertically. Using a Nav Mesh Agent, it can calculate the path to follow with the player as a destination, but only if in a certain looking range. That's the first thing I implmented. 
+
+Friday April 2nd 2021: Continued to work on the look radius and making the enemy move towards the player. Started to implement the fact that the enemy would stop at a certain range from the player. 
+
+Sunday April 4th 2021: Finished making the enemy stop at a certain range of the player. Many bugs occured until now that have taken many hours.  
+
+Monday April 5th 2021: Started the code to make the enemy and the player attack themselves once they are close enough, accordig to many parent and child classes that keep track of the characters stats, their amount of health, damage, armor, etc. It is quite complicated and I feel lost a bit.  
+
+Tuesday April 6th 2021: Almost finished to make them attack, but it does not work quite well. Also, I can't upload my game on Github anymore, I have many errors since a couple of days that I wrote Joachim about and he answered at the start of the week, but I couldn't make it work. Even asked Sylvain for help. I'll see tomorrow during class what is the problem with Joachim and also try to solve my bugs.  
+
+Wednesday April 7th 2021: I solved the Github issue and some bugs with Joachim at the end of class, but I couldn't make someone playtest my game because of that. I asked Joachim if I could do a playtest on my own with my family and friends and make it count as my Playtest Grade for this iteration and he says yes. This is what I will do tomorrow. 
+
+Thrusday April 8th 2021: Playtested the game with people I know and notes the responses in a Google Doc. Also scheduled a meeting tomorrow with Joachim to solve some issues that would take me tens of hours to solve while he knows what they are right away. 
+
+Friday April 9th 2021: Had the meeting with Joachim and solved the issues with not a lot of problems like I thought. Started working on the Colosseum. 
+
+Saturday April 10th 2021: Spent many many hours on the colosseum in Blender today. 
+
+Sunday April 11th 2021: Finished the touchups on the Colosseum, but after 6h of trying to make the UV mapping work for the export to Substance Painter, I gave up and said okay it will look trash but I accept it. Continued watching tutorials for enemy AI, started to look or make a mesh for the enemy and for the players' arms. After exporting the trash textures out of Substance Painter and importing them in unity with the mesh, I realized that the materials were even more disgusting inside of Unity than Substance Painter. I therefore gave up on the textures and created a material inside of Unity. 
+
+Monday April 12th 2021: After trying to animate a prefab in Unity for the enemy, I gave up and found the blender project for the enemy online, the same as the prefab. I then followed courses that I had in Cart361 my 3D class from last semester to import animations from Mixamo (which I tried to make it work inside Unity but it wouldn't), Weight Painted the mesh according to the animations, exported it the right way and managed to get them working inside Unity. However, the Animator and Animtation Controller were not working. Worked also on finishing the AI so it goes along with the mesh and the soon to be working animations. 
+
+Tuesday April 13th 2021: Hydro-Quebec cut the electricity for the whole morning, so I could only start working on it at 11h AM. I worked for 18 hours with some breaks to eat and walk my dog before finishing at 5 AM, 3.5 hours before class. Thanks Hydro-Quebec (My father works there also but that did not prevent anything)! Made the animations work with some minor issues that are still to be checked tomorrow with Joachim. The biggest hassle was the Health bars. I would make them work, change the name of a random thing that has no link or interaction with the healthbars and either one or the other of them would stop working. Finally made them work at 4 AM, so I saved the project and pushed it on Github so I had a working save somewhere before continuing. I renamed the game scene from SampleScene to GameScene and it stopped working again so I gave up. I finished working on the different menus and added sound effects and music before going to sleep.  
+
+Wednesday April 14th 2021: Demonstrated my game in front of the class and solved the issues quickly with Joachim. For some random reason, the healthbars started working again, so I left them like that and made a WebGL build straight away. Joachim suggested to apply the same Lighting settings to the menu as the GameScene for it not to be overriden because the lighting and colors were getting disgusting when played through the menus, but not in the GameScene itself. I followed his suggestion, but it did not change anything, so I uploaded it to Itch.io, and realized it was working there and not on Unity, so maybe it was just a rendering bug inside of the Unity editor. Updated the design journal and copy pasted my homemade Playtest responses in this wiki, which I had forgotten to do. 
 
 
