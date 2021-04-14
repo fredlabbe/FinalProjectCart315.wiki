@@ -16,7 +16,7 @@ Therefore, I wanted to ask many questions linked with this and other aspects of 
 
 3. What do you think of the distance at which the enemy stops in front of you for attacking? 
 
-4. Right now, the enemy only attacks in the console with a Debug.Log("Enemy attacking"); How can you imagine the actual attack animations and mechanics to be? Is there a certain way you think I sould implement that? 
+4. Right now, the enemy only attacks in the console with a Debug.Log("Enemy attacking"); How can you imagine the actual attack animations and mechanics to be? Is there a certain way you think I should implement that? 
 
 5. Within a certain resonnable range, what do you think should be added or implemented? 
 
