@@ -1,4 +1,4 @@
-## Welcome to the FinalProjectCart315 wiki! 
+# Welcome to the FinalProjectCart315 wiki! 
 
 For this iteration, I chose to continue my first prototype, because I am a huge fan on FPS Medieval games and I think there are not enough of them. 
 
@@ -8,7 +8,7 @@ That leads me to the second iteration. The first thing that I wanted to do and c
 
 Therefore, I wanted to ask many questions linked with this and other aspects of the prototype with the goal in mind. 
 
-# Questions for playtesters: 
+## Questions for playtesters: 
 
   
 
